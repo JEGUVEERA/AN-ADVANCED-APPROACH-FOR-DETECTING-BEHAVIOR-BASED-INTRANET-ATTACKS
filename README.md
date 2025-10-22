@@ -1,42 +1,70 @@
 
-```markdown
-# AN-ADVANCED-APPROACH-FOR-DETECTING-BEHAVIOR-BASED-INTRANET-ATTACKS
 
-## Overview
-This project explores advanced methodologies for detecting behavior-based intranet attacks using analytical and machine learning techniques. It focuses on monitoring network activities and analyzing user behavior to identify and mitigate security threats within organizational intranets.
+# AN ADVANCED APPROACH FOR DETECTING BEHAVIOR-BASED INTRANET ATTACKS
 
-## Features
-- Behavioral analysis of network activities
-- Detection algorithms for various intranet attack patterns
-- Visualization of attack detection results
-- Modular and easily extensible codebase
+## 📌 Overview
 
-## Technologies Used
-- Jupyter Notebook (93.1%)
-- HTML (5.3%)
-- Other (1.6%)
+This project explores advanced methodologies for detecting **behavior-based intranet attacks** using analytical and machine learning techniques. It focuses on **monitoring network activities** and **analyzing user behavior** to identify and mitigate security threats within organizational intranets.
 
-## Getting Started
+## 🚀 Features
 
-### Prerequisites
-- Python 3.x
-- Jupyter Notebook
-- Required Python libraries (see respective notebooks for requirements)
+* ✅ Behavioral analysis of network activities
+* ✅ Detection algorithms for various intranet attack patterns
+* ✅ Visualization of attack detection results
+* ✅ Modular and easily extensible codebase
 
-### Installation
+
+
+## 📦 Getting Started
+
+### ✅ Prerequisites
+
+Before you begin, ensure you have the following installed:
+
+* [Python 3.x](https://www.python.org/downloads/)
+* [Jupyter Notebook](https://jupyter.org/install)
+* Required Python libraries (see individual notebooks for specific dependencies)
+
+You can install the required libraries using pip:
+
+```bash
+pip install -r requirements.txt
 ```
-git clone https://github.com/JEGUVEERA/AN-ADVANCED-APPROACH-FOR-DETECTING-BEHAVIOR-BASED-INTRANET-ATTACKS.git
-cd AN-ADVANCED-APPROACH-FOR-DETECTING-BEHAVIOR-BASED-INTRANET-ATTACKS
+
+> *Note: If `requirements.txt` is not available, open each notebook and install missing libraries as needed using `!pip install <library>`.*
+
+### 🔧 Installation
+
+1. **Clone the repository**
+
+```bash
+git clone https://github.com/your-username/your-repo-name.git
+cd your-repo-name
 ```
-Open the Jupyter Notebooks and follow the cells for step-by-step analysis and experimentation.
 
-## Folder Structure
-- `notebooks/`: Main code and analytical work (Jupyter Notebooks)
-- `html/`: Visualization or report outputs
+2. **Start Jupyter Notebook**
 
-## Usage
-Open the main notebook in Jupyter, modify as needed, and execute all cells for a complete detection workflow.
-
-
+```bash
+jupyter notebook
 ```
+
+3. **Open notebooks and follow the instructions** in each for running behavior-based detection models and visualizing results.
+
+---
+
+## 📊 Project Structure (Example)
+
+```bash
+├── notebooks/
+│   ├── data_preprocessing.ipynb
+│   ├── feature_engineering.ipynb
+│   ├── attack_detection_model.ipynb
+│   └── visualization.ipynb
+├── data/
+│   └── intranet_logs.csv
+├── README.md
+└── requirements.txt
+```
+
+---
 
